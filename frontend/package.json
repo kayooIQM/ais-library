@@ -1,6 +1,6 @@
 {
   "name": "ais-library-frontend",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "private": true,
   "scripts": { "dev": "vite", "build": "vite build" },
   "dependencies": { "vue": "^3.4.0", "vue-router": "^4.3.0" },
