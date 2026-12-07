@@ -11,3 +11,4 @@ class Reader(models.Model):
     pd_consent = models.BooleanField('Согласие на обработку ПДн')
     status = models.CharField(max_length=10, default='ACTIVE')
     block_reason = models.CharField(max_length=200, blank=True)
+# M2: регистрация читателя (ФТ02)
