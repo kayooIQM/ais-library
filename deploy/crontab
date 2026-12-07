@@ -1,0 +1,4 @@
+# M8: ежедневная проверка сроков в 01:00
+0 1 * * * cd /srv/library && .venv/bin/python backend/manage.py run_daily
+# НФТ5: ежесуточная резервная копия БД
+30 2 * * * pg_dump -Fc library > /backup/library_$(date +\%F).dump
