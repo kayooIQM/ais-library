@@ -1,6 +1,6 @@
 """M8 Планировщик: ежедневная проверка (запускается cron)."""
 FINE_PER_DAY = 10
-FINE_LIMIT = 500
+FINE_LIMIT = 500  # предел за одну выдачу (БП)
 
 
 def fine_for(days_overdue: int) -> int:
