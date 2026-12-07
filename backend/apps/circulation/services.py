@@ -21,3 +21,4 @@ def issue(reader, copy):
     copy.save(update_fields=['status'])
     due = timezone.localdate() + timedelta(days=LOAN_DAYS)
     return copy.loans.create(reader=reader, due_at=due)
+# НФТ4: блокировка строки экземпляра при выдаче
